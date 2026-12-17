@@ -2,7 +2,9 @@
 
 **Software Engineer II @ Techzu · Full-Stack · Agentic AI Engineering**
 
-I build production SaaS, from ERP platforms on SAP Business One workflows to booking and dispatch systems. I ship with an **agentic AI workflow** across **Claude Code, Codex and Cursor**: agents scaffold, implement and test, while I own the architecture, review and quality.
+Full Stack Engineer | AI Engineer | Scalable SaaS & Enterprise Solutions
+
+Engineering scalable software, intelligent automation, and AI-driven solutions. I specialize in building robust SaaS platforms, ERP systems, and LLM-powered applications that simplify complex business operations and solve real-world challenges.
 
 ### ⚡ Highlights
 
