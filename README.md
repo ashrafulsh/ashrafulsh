@@ -9,7 +9,7 @@ Full-stack software engineer and team lead with 3.7+ years building enterprise S
 - 🏗️ **Now:** Software Engineer II (Team Lead) at Techzu, owning Purchasing end to end in a SaaS ERP built on SAP Business One workflows
 - ⚡ **Impact:** Item Master API from ~8s to ~225ms; an agentic Claude Code workflow that cut code review time by 70%+
 - 🧭 **Focus:** system design, PostgreSQL performance, AI engineering
-- 📍 **Based in:** Dhaka, Bangladesh. Open to onsite, hybrid and remote roles, and to relocating
+- 🌍 **Open to:** onsite, hybrid and remote roles, and relocating
 
 <p>
   <a href="https://ashraful.uk"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-007270?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>

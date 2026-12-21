@@ -24,5 +24,4 @@
     <circle r="64" stroke-width="2" opacity="0.6"/>
     <circle r="12" fill="#007270" stroke="none"/>
   </g>
-  <text x="1136" y="270" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#6b5a4a">Dhaka, Bangladesh</text>
 </svg>
