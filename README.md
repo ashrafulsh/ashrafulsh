@@ -7,8 +7,7 @@
 Full-stack software engineer and team lead with 3.7+ years building enterprise SaaS, ERP and booking platforms with TypeScript, React, Next.js, Node.js and PostgreSQL. I build a multi-industry SaaS ERP for BDO Singapore, lead a team of 5 engineers and am the main technical contact for 2 clients. I also build AI products, from RAG and document AI to human-in-the-loop LLM triage.
 
 - 🏗️ **Now:** Software Engineer II (Team Lead) at Techzu, owning Purchasing end to end in a SaaS ERP built on SAP Business One workflows
-- ⚡ **Impact:** Item Master API from ~8s to ~225ms; an agentic Claude Code workflow that cut code review time by 70%+
-- 🧭 **Focus:** system design, PostgreSQL performance, AI engineering
+- 🧭 **Focus:** AI Engineering, System Design, Test Strategy, Developer Platform
 - 🌍 **Open to:** onsite, hybrid and remote roles, and relocating
 
 <p>
@@ -21,6 +20,14 @@ Full-stack software engineer and team lead with 3.7+ years building enterprise S
   <a href="https://x.com/ashrafulio"><img alt="X" src="https://img.shields.io/badge/X-007270?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://gitlab.com/ashrafulsh"><img alt="GitLab" src="https://img.shields.io/badge/GitLab-007270?style=for-the-badge&logo=gitlab&logoColor=white" /></a>
 </p>
+
+### 🛠️ What I build for my team
+
+- **Test platform:** set up the ERP's five-layer test stack: backend unit, API checks against a real test backend, frontend unit, component checks in a real browser and Playwright screen checks. Added a local merge gate in Git hooks and mapped all 40 release scenarios to the checks that prove them; I wrote 80+ of the test files and own the testing guide.
+- **Shared components:** moved the entry, list and report screens onto one set of shared inputs, grids, search boxes and modals, and built shared pieces such as the draft edit lock, the row actions menu and the column picker. The team builds new screens from them through the reusable components guide I co-maintain (59 documented components and helpers).
+- **AI workflow:** designed the team's Claude Code workflow: custom agents for implementation, PR review, regression checks and E2E smoke tests, plus custom skills, evals and hooks that block unsafe changes. Adopted team-wide, it cut code review time by 70%+.
+- **Performance:** rebuilt the Item Master API as a two-phase paginated query with parallel sub-queries, from ~8s to ~225ms.
+- **Team tooling:** Team Timesheet fills the daily timesheet for 20+ colleagues and saves 140+ developer hours a month.
 
 ### 🧱 Stack
 
