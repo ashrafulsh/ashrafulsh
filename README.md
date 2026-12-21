@@ -1,79 +1,77 @@
-# MD Ashraful Islam
+<p align="center">
+  <a href="https://ashraful.uk"><img src="assets/banner.svg" alt="MD Ashraful Islam: Full-Stack Software Engineer and Team Lead" width="100%" /></a>
+</p>
 
-**Full-Stack Software Engineer | Team Lead** · Dhaka, Bangladesh · open to onsite, hybrid, remote and relocation
+### Hi, I'm Ashraful 👋
 
-[Portfolio](https://ashraful.uk) · [Resume](https://resume.ashraful.uk) · [LinkedIn](https://www.linkedin.com/in/ashrafulsh/) · [Email](mailto:ashraful.codesmith@gmail.com) · [Book a call](https://cal.com/ashraful-islam)
+Full-stack software engineer and team lead with 3.7+ years building enterprise SaaS, ERP and booking platforms with TypeScript, React, Next.js, Node.js and PostgreSQL. I build a multi-industry SaaS ERP for BDO Singapore, lead a team of 5 engineers and am the main technical contact for 2 clients. I also build AI products, from RAG and document AI to human-in-the-loop LLM triage.
 
-Full-stack engineer with 3.7+ years building enterprise SaaS, ERP and booking platforms with TypeScript, React, Next.js, Node.js and PostgreSQL. I lead a team of 5 on a multi-industry SaaS ERP for BDO Singapore, build AI products from RAG and document AI to human-in-the-loop LLM triage, and ship through an agentic workflow with custom coding agents.
+- 🏗️ **Now:** Software Engineer II (Team Lead) at Techzu, owning Purchasing end to end in a SaaS ERP built on SAP Business One workflows
+- ⚡ **Impact:** Item Master API from ~8s to ~225ms; an agentic Claude Code workflow that cut code review time by 70%+
+- 🧭 **Focus:** system design, PostgreSQL performance, AI engineering
+- 📍 **Based in:** Dhaka, Bangladesh. Open to onsite, hybrid and remote roles, and to relocating
 
-### Highlights
+<p>
+  <a href="https://ashraful.uk"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-007270?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://ashraful.uk/read"><img alt="Quick Reads" src="https://img.shields.io/badge/Quick_Reads-007270?style=for-the-badge&logo=rss&logoColor=white" /></a>
+  <a href="https://resume.ashraful.uk"><img alt="Resume" src="https://img.shields.io/badge/Resume-007270?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/ashrafulsh/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-007270?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NXYtNS41N2MwLTEuMzMtLjAzLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMiAyLjA2IDIuMDYgMCAwIDEgMCA0LjEyek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8+PC9zdmc+" /></a>
+  <a href="mailto:ashraful.codesmith@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-007270?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://discord.com/users/571758532576149515"><img alt="Discord" src="https://img.shields.io/badge/Discord-007270?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="https://x.com/ashrafulio"><img alt="X" src="https://img.shields.io/badge/X-007270?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://gitlab.com/ashrafulsh"><img alt="GitLab" src="https://img.shields.io/badge/GitLab-007270?style=for-the-badge&logo=gitlab&logoColor=white" /></a>
+</p>
 
-- **Team lead** on one of two SaaS ERP products for BDO Singapore, built on SAP Business One workflows; main technical contact for 2 clients
-- **Ownership** of Purchasing end to end: 6 linked documents from Purchase Request to Goods Return, with automated journal entries and GL determination
-- **Performance:** rebuilt the Item Master API from ~8s to ~225ms (97% faster)
-- **AI engineering:** designed the team's Claude Code workflow (custom agents, skills, evals and safety hooks); code review time down 70%+
-- **Ambufast:** led delivery of Bangladesh's largest ambulance booking platform, from booking and dispatch to billing and payment
+### 🧱 Stack
 
-### Featured work
+**Languages**<br/>
+<img alt="TypeScript, JavaScript, Go, Python" src="https://skillicons.dev/icons?i=ts,js,go,py" height="40" /><br/>
+<sub>also SQL</sub>
 
-| Project | What it is | Links |
-|---|---|---|
-| **MailTriage Pro** | Human-in-the-loop AI for a bank's support inbox: keyword rules and sentence embeddings vote, a local LLM breaks ties, complaints go to a person. 90% precision at 2× coverage, ~60 ms per email, no cloud AI | [Code](https://github.com/ashrafulsh/mailtriage-pro) · [System design](https://ashrafulsh.github.io/mailtriage-pro/) |
-| **FormLens Pro** | Document AI that turns scanned bank forms into validated JSON, with four-eyes approval and a hash-chained audit log. 97.9% field accuracy, 2.9 s per form | [Code](https://github.com/ashrafulsh/formlens-pro) · [System design](https://ashrafulsh.github.io/formlens-pro/) |
-| **HRMS Pro** | Multi-tenant HR platform, hiring to payroll to exit: Postgres row-level security, BullMQ workers, read-only AI tools. p95 766→156 ms, 1,700+ tests | [Live](https://hrms.ashraful.uk/) · [System design](https://ashrafulsh.github.io/hrms-pro/) |
-| **Porashona** | RAG tutor over the NCTB curriculum that cites the page behind every answer, with bring-your-own Anthropic, OpenAI or Gemini keys | [Demo](https://youtu.be/xep1fDpQrZE) |
-| **Claude Auto-Resume** | VS Code extension that resumes Claude Code chats when a usage limit resets | [Marketplace](https://marketplace.visualstudio.com/items?itemName=ashraful.claude-auto-resume) · [Code](https://github.com/ashrafulsh/claude-auto-resume) |
+**Frontend**<br/>
+<img alt="React, Next.js, Svelte" src="https://skillicons.dev/icons?i=react,nextjs,svelte" height="40" /><br/>
+<sub>also React Native, SvelteKit, TanStack Query, Zustand</sub>
 
-### Stack
+**Backend**<br/>
+<img alt="Node.js, Bun, Express, NestJS, FastAPI" src="https://skillicons.dev/icons?i=nodejs,bun,express,nestjs,fastapi" height="40" /><br/>
+<sub>also WebSocket, BullMQ</sub>
 
-**Architecture:** system design, SaaS ERP architecture, multi-tenancy, REST API design, message queues and event-driven workflows, caching
+**Data**<br/>
+<img alt="PostgreSQL, MySQL, Redis, MongoDB, RabbitMQ, Supabase, Firebase, Sequelize, Prisma" src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,rabbitmq,supabase,firebase,sequelize,prisma" height="40" /><br/>
+<sub>also pgvector, TypeORM, Mongoose, Drizzle</sub>
 
-**Languages & frameworks**<br>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
+**AI &amp; agents**<br/>
+<img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" />
+<img alt="MCP" src="https://img.shields.io/badge/MCP-1E1E1E?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
+<img alt="Anthropic" src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" />
+<img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-412991?style=flat-square" />
+<img alt="Gemini" src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+<img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+<img alt="vLLM" src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" />
+<img alt="RAG" src="https://img.shields.io/badge/RAG-555555?style=flat-square" /><br/>
+<sub>also LLM integration, embeddings, vision LLMs, document AI, custom coding agents, custom skills and evals</sub>
 
-**Data**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-DC382D?style=flat-square)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
+**Cloud &amp; DevOps**<br/>
+<img alt="Azure, Docker, Linux, Nginx, Cloudflare, Vercel, GitHub Actions, Git" src="https://skillicons.dev/icons?i=azure,docker,linux,nginx,cloudflare,vercel,githubactions,git" height="40" /><br/>
+<sub>also DigitalOcean, Coolify, PM2</sub>
 
-**AI & agents**<br>
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-1E1E1E?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-555555?style=flat-square)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat-square)
+**Quality &amp; observability**<br/>
+<img alt="Vitest, Jest, Cypress, Sentry" src="https://skillicons.dev/icons?i=vitest,jest,cypress,sentry" height="40" /><br/>
+<sub>also Playwright, Supertest, k6, Pino, ESLint, Husky, security gates</sub>
 
-**Cloud, DevOps & quality**<br>
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
-![Coolify](https://img.shields.io/badge/Coolify-6B16ED?style=flat-square)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
+**Architecture:** system design, SaaS ERP architecture, multi-tenancy, REST API design, message queues, event-driven workflows, caching<br/>
+**ERP domain:** SAP Business One workflows, procure-to-pay, journal entries, GL determination
 
-**ERP domain:** SAP Business One workflows, procure-to-pay, journal entries and GL determination
+### 📊 Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ashrafulsh&show_icons=true&locale=en&bg_color=faf6f0&title_color=2a1f17&text_color=4a3a2c&icon_color=007270&border_color=2a1f17&border_radius=12" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=ashrafulsh&layout=compact&locale=en&bg_color=faf6f0&title_color=2a1f17&text_color=4a3a2c&icon_color=007270&border_color=2a1f17&border_radius=12" alt="Top languages" />
+</p>
+
+<p>
+  <a href="https://github.com/ashrafulsh?tab=repositories"><img alt="Public repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fashrafulsh&query=%24.public_repos&label=Public%20repos&color=007270&style=flat-square&logo=github" /></a>
+  <a href="https://github.com/ashrafulsh?tab=repositories"><img alt="Stars" src="https://img.shields.io/github/stars/ashrafulsh?label=Stars&color=007270&style=flat-square&logo=github" /></a>
+  <a href="https://github.com/ashrafulsh?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/ashrafulsh?label=Followers&color=007270&style=flat-square&logo=github" /></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ashrafulsh&label=Profile%20views&color=007270&style=flat-square" />
+</p>
