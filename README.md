@@ -61,17 +61,3 @@ Full-stack software engineer and team lead with 3.7+ years building enterprise S
 
 **Architecture:** system design, SaaS ERP architecture, multi-tenancy, REST API design, message queues, event-driven workflows, caching<br/>
 **ERP domain:** SAP Business One workflows, procure-to-pay, journal entries, GL determination
-
-### 📊 Stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ashrafulsh&show_icons=true&locale=en&bg_color=faf6f0&title_color=2a1f17&text_color=4a3a2c&icon_color=007270&border_color=2a1f17&border_radius=12" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=ashrafulsh&layout=compact&locale=en&bg_color=faf6f0&title_color=2a1f17&text_color=4a3a2c&icon_color=007270&border_color=2a1f17&border_radius=12" alt="Top languages" />
-</p>
-
-<p>
-  <a href="https://github.com/ashrafulsh?tab=repositories"><img alt="Public repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fashrafulsh&query=%24.public_repos&label=Public%20repos&color=007270&style=flat-square&logo=github" /></a>
-  <a href="https://github.com/ashrafulsh?tab=repositories"><img alt="Stars" src="https://img.shields.io/github/stars/ashrafulsh?label=Stars&color=007270&style=flat-square&logo=github" /></a>
-  <a href="https://github.com/ashrafulsh?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/ashrafulsh?label=Followers&color=007270&style=flat-square&logo=github" /></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ashrafulsh&label=Profile%20views&color=007270&style=flat-square" />
-</p>
